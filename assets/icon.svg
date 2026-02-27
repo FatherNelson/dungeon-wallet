@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="coinGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD700"/>
+      <stop offset="50%" style="stop-color:#FFA500"/>
+      <stop offset="100%" style="stop-color:#B8860B"/>
+    </linearGradient>
+    <linearGradient id="leather" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#5C3D1E"/>
+      <stop offset="100%" style="stop-color:#3D2914"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background pouch -->
+  <ellipse cx="256" cy="300" rx="180" ry="160" fill="url(#leather)" stroke="#2a1a0a" stroke-width="8"/>
+
+  <!-- Pouch opening -->
+  <ellipse cx="256" cy="180" rx="140" ry="40" fill="#1a1410"/>
+  <ellipse cx="256" cy="180" rx="140" ry="40" fill="none" stroke="#8B7355" stroke-width="4"/>
+
+  <!-- Drawstring -->
+  <path d="M116 180 Q90 120 130 100 Q170 80 200 140" fill="none" stroke="#8B7355" stroke-width="6" stroke-linecap="round"/>
+  <path d="M396 180 Q420 120 380 100 Q340 80 310 140" fill="none" stroke="#8B7355" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Coins peeking out -->
+  <ellipse cx="200" cy="160" rx="45" ry="15" fill="url(#coinGold)" stroke="#B8860B" stroke-width="3"/>
+  <ellipse cx="310" cy="150" rx="40" ry="12" fill="#C0C0C0" stroke="#808080" stroke-width="3"/>
+  <ellipse cx="260" cy="145" rx="42" ry="14" fill="url(#coinGold)" stroke="#B8860B" stroke-width="3"/>
+
+  <!-- Coin details -->
+  <text x="200" y="166" text-anchor="middle" fill="#8B4513" font-family="serif" font-size="18" font-weight="bold">GP</text>
+  <text x="310" y="156" text-anchor="middle" fill="#666" font-family="serif" font-size="16" font-weight="bold">SP</text>
+  <text x="260" y="151" text-anchor="middle" fill="#8B4513" font-family="serif" font-size="16" font-weight="bold">GP</text>
+
+  <!-- Decorative stitching -->
+  <path d="M120 280 Q140 320 120 360" fill="none" stroke="#2a1a0a" stroke-width="2" stroke-dasharray="8,4"/>
+  <path d="M392 280 Q372 320 392 360" fill="none" stroke="#2a1a0a" stroke-width="2" stroke-dasharray="8,4"/>
+</svg>

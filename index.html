@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com;">
+  <title>Dungeon Wallet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Header -->
+    <header class="ledger-header">
+      <div class="header-ornament left"></div>
+      <h1>Dungeon Wallet</h1>
+      <p class="subtitle">Treasury Ledger</p>
+      <div class="header-ornament right"></div>
+    </header>
+
+    <!-- Coin Animation Container -->
+    <div class="coin-animation-container" id="coinContainer"></div>
+
+    <!-- Balance Display -->
+    <section class="balance-section">
+      <h2 class="section-title">Current Holdings</h2>
+      <div class="balance-grid">
+        <div class="coin-display platinum">
+          <div class="coin-icon">PP</div>
+          <span class="coin-value" id="platinumBalance">0</span>
+          <span class="coin-label">Platinum</span>
+        </div>
+        <div class="coin-display gold">
+          <div class="coin-icon">GP</div>
+          <span class="coin-value" id="goldBalance">0</span>
+          <span class="coin-label">Gold</span>
+        </div>
+        <div class="coin-display electrum">
+          <div class="coin-icon">EP</div>
+          <span class="coin-value" id="electrumBalance">0</span>
+          <span class="coin-label">Electrum</span>
+        </div>
+        <div class="coin-display silver">
+          <div class="coin-icon">SP</div>
+          <span class="coin-value" id="silverBalance">0</span>
+          <span class="coin-label">Silver</span>
+        </div>
+        <div class="coin-display copper">
+          <div class="coin-icon">CP</div>
+          <span class="coin-value" id="copperBalance">0</span>
+          <span class="coin-label">Copper</span>
+        </div>
+      </div>
+      <div class="total-value">
+        <span class="total-label">Total Value:</span>
+        <span class="total-amount" id="totalValue">0 GP</span>
+      </div>
+    </section>
+
+    <!-- Transaction Form -->
+    <section class="transaction-section">
+      <h2 class="section-title">Record Transaction</h2>
+      <div class="transaction-type-toggle">
+        <button class="type-btn active" id="addBtn" data-type="add">
+          <span class="icon">+</span> Deposit
+        </button>
+        <button class="type-btn" id="subtractBtn" data-type="subtract">
+          <span class="icon">−</span> Withdraw
+        </button>
+      </div>
+      <form id="transactionForm" class="transaction-form">
+        <div class="coin-inputs">
+          <div class="input-group platinum">
+            <label for="inputPlatinum">PP</label>
+            <input type="number" id="inputPlatinum" min="0" value="0">
+          </div>
+          <div class="input-group gold">
+            <label for="inputGold">GP</label>
+            <input type="number" id="inputGold" min="0" value="0">
+          </div>
+          <div class="input-group electrum">
+            <label for="inputElectrum">EP</label>
+            <input type="number" id="inputElectrum" min="0" value="0">
+          </div>
+          <div class="input-group silver">
+            <label for="inputSilver">SP</label>
+            <input type="number" id="inputSilver" min="0" value="0">
+          </div>
+          <div class="input-group copper">
+            <label for="inputCopper">CP</label>
+            <input type="number" id="inputCopper" min="0" value="0">
+          </div>
+        </div>
+        <div class="note-group">
+          <label for="transactionNote">Note (optional)</label>
+          <input type="text" id="transactionNote" placeholder="e.g., Loot from dragon hoard...">
+        </div>
+        <button type="submit" class="submit-btn" id="submitBtn">
+          <span class="btn-text">Record Deposit</span>
+        </button>
+      </form>
+    </section>
+
+    <!-- Transaction History -->
+    <section class="history-section">
+      <div class="history-header">
+        <h2 class="section-title">Transaction History</h2>
+        <button class="clear-btn" id="clearHistoryBtn" title="Clear History">
+          ✕ Clear
+        </button>
+      </div>
+      <div class="history-list" id="historyList">
+        <p class="empty-state">No transactions recorded yet...</p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="ledger-footer">
+      <button class="reset-btn" id="resetBtn">Reset All</button>
+    </footer>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
